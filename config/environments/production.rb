@@ -94,5 +94,6 @@ Rails.application.configure do
   "smoker-bank.com",
   "www.smoker-bank.com",
   "smoker-bank.onrender.com" # 念のためRenderドメインも残しておく
+  "smoker-bank-another.onrender.com"
 ]
 end
